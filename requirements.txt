@@ -1,3 +1,9 @@
 pandas
 numpy
--e .
+seaborn
+ipykernel
+matplotlib
+scikit-learn
+catboost
+xgboost
+#-e .

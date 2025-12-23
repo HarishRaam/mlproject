@@ -59,11 +59,4 @@ if __name__ == '__main__':
         test_arr=test_arr
         )
     print(f'Best Model : {best_model_name}')
-    print(f'Best Model R2-Score : {best_model_score}')
-    
-    
-            
-
-    
-
-    
+    print(f'Best Model R2-Score : {best_model_score}')  
